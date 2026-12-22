@@ -32,7 +32,6 @@ jobs:
         git
         glibc
         glibc-runner
-        resolv-conf
         tar
       env: |
         RELEASE_VERSION=${{ inputs.version }}
